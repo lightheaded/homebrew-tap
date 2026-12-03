@@ -1,8 +1,8 @@
 class Kuula < Formula
   desc "Local, diarized speech-to-text for Apple Silicon Macs"
   homepage "https://github.com/lightheaded/kuula"
-  url "https://github.com/lightheaded/kuula/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "5d6ec7dc467faf3dee2580619a6bb8634ee1d2b5304f16b5b4a1285859a79f58"
+  url "https://github.com/lightheaded/kuula/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "b4f3c448ff397642a8014e72959f3ee5b510723e1169e81653bba2da2b3efc56"
   license "MIT"
   head "https://github.com/lightheaded/kuula.git", branch: "main"
 
