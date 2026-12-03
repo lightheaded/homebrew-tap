@@ -3,6 +3,8 @@
 Personal Homebrew tap.
 
 ```sh
+brew tap lightheaded/tap
+brew trust lightheaded/tap
 brew install lightheaded/tap/kuula
 ```
 

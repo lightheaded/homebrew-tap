@@ -4,6 +4,7 @@ class Kuula < Formula
   url "https://github.com/lightheaded/kuula/archive/refs/tags/v0.1.0.tar.gz"
   sha256 "5d6ec7dc467faf3dee2580619a6bb8634ee1d2b5304f16b5b4a1285859a79f58"
   license "MIT"
+  head "https://github.com/lightheaded/kuula.git", branch: "main"
 
   depends_on "python@3.13"
   depends_on "ffmpeg"
